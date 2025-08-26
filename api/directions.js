@@ -1,0 +1,1 @@
+export default ()=> new Response(JSON.stringify({ok:true,api:'directions'}),{headers:{'content-type':'application/json'}})

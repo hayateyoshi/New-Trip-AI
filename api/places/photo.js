@@ -1,0 +1,1 @@
+export default ()=> new Response(JSON.stringify({ok:true,api:'places/photo'}),{headers:{'content-type':'application/json'}})

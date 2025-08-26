@@ -1,0 +1,1 @@
+export default ()=> new Response(JSON.stringify({ok:true,api:'geocode'}),{headers:{'content-type':'application/json'}})
